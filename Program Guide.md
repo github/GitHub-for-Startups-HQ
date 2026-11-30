@@ -2,9 +2,9 @@
 
 [Apply](./README.md#before-you-apply) · [Set up](./Program%20Guide.md) · [Build](./Resources%20Page.md#learn-by-doing) · [Share](./Partner%20Assets.md)
 
-Use this guide after approval. **Confirm the enterprise account in GitHub's email to the applicant first.** Credits belong to the enterprise account in your application and cannot be transferred.
+You're approved. **First, confirm the enterprise account named in GitHub's email to the applicant.** Credits belong to that account and can't be transferred.
 
-For the offer, eligibility, and application route, start with [GitHub for Startups](./README.md#the-offer).
+Still applying? Start with [GitHub for Startups](./README.md#the-offer).
 
 ## Confirm your account
 
@@ -34,9 +34,9 @@ Read the [current program terms](https://github.com/enterprise/startups) and use
 
 ## Put one workflow to work
 
-Choose one task your team needs now. Review setup, policy, and billing requirements before enabling products.
+Pick one thing your team needs this week and get it working. Check setup, policy, and billing requirements before you turn products on.
 
-Start with a [hands-on exercise and its product setup guide](./Resources%20Page.md#learn-by-doing): practice in a sample repository, then follow the maintained documentation for your team's setup.
+Start with a [hands-on exercise and its setup guide](./Resources%20Page.md#learn-by-doing): practice in a sample repository, then roll it out to your team.
 
 ## Need help?
 

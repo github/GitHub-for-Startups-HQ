@@ -2,7 +2,7 @@
 
 [Apply](./README.md#before-you-apply) · [Set up](./Program%20Guide.md) · [Build](./Resources%20Page.md#learn-by-doing) · [Share](./Partner%20Assets.md)
 
-Pick one useful workflow and finish it. These resources are public, but product access and usage requirements still apply. For approved-account setup, use the [program guide](./Program%20Guide.md).
+Pick one workflow, finish it, then turn it on for your team. These resources are public; product access and usage requirements still apply. Setting up an approved account? Use the [program guide](./Program%20Guide.md).
 
 ## Learn by doing
 

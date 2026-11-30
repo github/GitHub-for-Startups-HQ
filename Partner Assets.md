@@ -2,13 +2,13 @@
 
 [Apply](./README.md#before-you-apply) · [Set up](./Program%20Guide.md) · [Build](./Resources%20Page.md#learn-by-doing) · [Share](./Partner%20Assets.md)
 
-**Use the exact referral link GitHub supplied for your organization.** If the link is missing or uncertain, ask your GitHub for Startups contact or [program support](./README.md#get-help).
+Founders apply through you, so here's what you need to share it. **Always use the exact referral link GitHub gave your organization.** Missing or unsure? Ask your GitHub for Startups contact or [program support](./README.md#get-help).
 
 ## Copy for an approved partner
 
 Use in a marketplace profile, portfolio page, or newsletter after GitHub confirms your partnership:
 
-> Eligible startups affiliated with [Partner name] can apply for GitHub for Startups. GitHub reviews each application.
+> Eligible startups affiliated with [Partner name] can apply for GitHub for Startups: credits toward GitHub Enterprise, Copilot, Advanced Security, and Actions. GitHub reviews each application.
 >
 > Review the [current offer, eligibility, and billing guidance](https://github.com/enterprise/startups), then apply through our exact referral link. Active products transition to standard paid billing when credits run out or expire.
 
