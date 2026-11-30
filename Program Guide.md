@@ -1,69 +1,47 @@
-# Program Guide
-![Screenshot 2023-08-09 at 1 56 47 PM](https://github.com/GitHub-for-Startups/Global-Repo/assets/104146251/be5cf99c-f3ac-4956-9152-d1ad9358356f)
+# Set up your approved account
 
+[Back to GitHub for Startups](./README.md)
 
-This guide was put together in order to better serve you in navigating all you need to know as it pertains to the program and setting up your GitHub account. If you have any questions or suggestions for additional content, please feel free to reach out to us using the **expedited support** link [HERE](https://support.github.com/contact?tags=hh-github-for-startups).
+Use this guide after approval. Confirm the account first, then set up billing, access, and one useful workflow.
 
-<details><summary> General Topics
-  </summary>
+For the offer, eligibility, and application route, start with [GitHub for Startups](./README.md#the-offer).
 
-- [Types of GitHub accounts](https://docs.github.com/en/get-started/learning-about-github/types-of-github-accounts)
+## Confirm your account
 
-- [GitHub Enterprise](https://docs.github.com/en/enterprise-cloud@latest/admin/overview/about-github-for-enterprises)
+Credits belong to the enterprise account in your application and cannot be transferred. The program supports Enterprise Cloud accounts on GitHub.com only, not GitHub Enterprise Server instances or enterprises with data residency.
 
-- [GitHub Enterprise Best Practices](https://docs.github.com/en/enterprise-cloud@latest/admin/overview/best-practices-for-enterprises)
+- New to personal, organization, and enterprise accounts? Start with [types of GitHub accounts](https://docs.github.com/en/get-started/learning-about-github/types-of-github-accounts).
+- Match the enterprise account to GitHub's email to the applicant before changing plans or moving repositories.
+- Before a transfer, read [adding organizations to your enterprise](https://docs.github.com/en/enterprise-cloud@latest/admin/managing-accounts-and-repositories/managing-organizations-in-your-enterprise/adding-organizations-to-your-enterprise).
+- For administration, use the [Enterprise Cloud documentation](https://docs.github.com/en/enterprise-cloud@latest). For an account mismatch, ask [program support](./README.md#get-help).
 
-- [What comes with the GFS Offer?](https://github.com/enterprise/startups)
+## Plan for billing
 
-</details>
+- **One redemption:** previous GitHub Enterprise credits through Microsoft or GitHub for Startups count.
+- **Payment method required:** expect an authorization charge. A missing payment method or failed authorization will lock the account.
+- **Watch the primary email:** program and billing communications go to the enterprise owner.
+- **Paid transition:** active products move to paid billing when credits run out or expire. Review usage and decide what to keep before then.
+- **Azure billing:** if a subscription is attached, GitHub for Startups credits apply first. After they are exhausted, all usage is charged to that Azure subscription.
+- **Early downgrade:** you forfeit remaining credits and eligibility to reapply.
 
-<details><summary> Onboarding
-</summary>
-  
-- [Terms of Service upgrade](https://docs.github.com/en/organizations/managing-organization-settings/upgrading-to-the-corporate-terms-of-service)
+Read the [current program terms](https://github.com/enterprise/startups) and use [GitHub billing documentation](https://docs.github.com/en/billing) to track usage, budgets, and charges. Do not treat a plan change as a program application.
 
-- [Adding Organizations to your Enterprise](https://docs.github.com/en/enterprise-cloud@latest/admin/user-management/managing-organizations-in-your-enterprise/adding-organizations-to-your-enterprise)
+## Give your team access
 
-- [Converting User → Organization](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-personal-account/converting-a-user-into-an-organization)
+Choose administrators with [enterprise roles](https://docs.github.com/en/enterprise-cloud@latest/admin/managing-accounts-and-repositories/managing-roles-in-your-enterprise/abilities-of-roles), configure [membership and teams](https://docs.github.com/en/organizations), and review [account security](https://docs.github.com/en/authentication).
 
-</details>
+## Put one workflow to work
 
-<details><summary> Roles & People
-</summary>
-  
-- [Roles in an Enterprise](https://docs.github.com/en/enterprise-cloud@latest/admin/user-management/managing-users-in-your-enterprise/roles-in-an-enterprise)
+Choose one task your team needs now. Review setup, policy, and billing requirements before enabling products.
 
-- [Inviting others to manage your Enterprise](https://docs.github.com/en/enterprise-cloud@latest/admin/user-management/managing-users-in-your-enterprise/inviting-people-to-manage-your-enterprise)
+| Goal | Start here |
+| --- | --- |
+| Configure AI-assisted development | [GitHub Copilot](https://docs.github.com/en/copilot) |
+| Automate builds, tests, and deployment | [GitHub Actions](https://docs.github.com/en/actions) |
+| Find and address security issues | [Code security](https://docs.github.com/en/code-security) |
 
-- [View people in your Enterprise](https://docs.github.com/en/enterprise-cloud@latest/admin/user-management/managing-users-in-your-enterprise/viewing-people-in-your-enterprise)
+For practice in a sample repository, start with one of the [hands-on exercises](./Resources%20Page.md#learn-by-doing).
 
-- [Removing a member from your Enterprise](https://docs.github.com/en/enterprise-cloud@latest/admin/user-management/managing-users-in-your-enterprise/removing-a-member-from-your-enterprise)
+## Need help?
 
-- [Managing organization members within your Enterprise](https://docs.github.com/en/enterprise-cloud@latest/admin/user-management/managing-users-in-your-enterprise/managing-organization-members-in-your-enterprise)
-
-</details>
-
-<details><summary> Copilot for Business
-</summary>
-  
-- [About Copilot for Business](https://docs.github.com/en/enterprise-cloud@latest/copilot/overview-of-github-copilot/about-github-copilot-for-business)
-
-- [Configuring Copilot settings in your organization](https://docs.github.com/en/enterprise-cloud@latest/copilot/configuring-github-copilot/configuring-github-copilot-settings-in-your-organization)
-
-</details>
-
-<details><summary> Pricing
-</summary>
-  
-- [General pricing](https://github.com/pricing)
-
-- [Pricing calculator](https://github.com/pricing/calculator?feature=actions)
-
-</details>
-
-<details><summary> Termination
-</summary>
-  
-- [Remove organizations from your Enterprise](https://docs.github.com/en/enterprise-cloud@latest/admin/user-management/managing-organizations-in-your-enterprise/removing-organizations-from-your-enterprise)
-
-</details>
+Use the [support directory](./README.md#get-help) for program questions or product troubleshooting.
