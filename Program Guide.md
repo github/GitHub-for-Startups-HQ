@@ -1,14 +1,14 @@
 # Set up your approved account
 
-[Back to GitHub for Startups](./README.md)
+[Apply](./README.md#before-you-apply) · [Set up](./Program%20Guide.md) · [Build](./Resources%20Page.md#learn-by-doing) · [Share](./Partner%20Assets.md)
 
-Use this guide after approval. Confirm the account first, then set up billing, access, and one useful workflow.
+Use this guide after approval. **Confirm the enterprise account in GitHub's email to the applicant first.** Credits belong to the enterprise account in your application and cannot be transferred.
 
 For the offer, eligibility, and application route, start with [GitHub for Startups](./README.md#the-offer).
 
 ## Confirm your account
 
-Credits belong to the enterprise account in your application and cannot be transferred. The program supports Enterprise Cloud accounts on GitHub.com only, not GitHub Enterprise Server instances or enterprises with data residency.
+The program supports Enterprise Cloud accounts on GitHub.com only, not GitHub Enterprise Server instances or enterprises with data residency.
 
 - New to personal, organization, and enterprise accounts? Start with [types of GitHub accounts](https://docs.github.com/en/get-started/learning-about-github/types-of-github-accounts).
 - Match the enterprise account to GitHub's email to the applicant before changing plans or moving repositories.
@@ -28,19 +28,15 @@ Read the [current program terms](https://github.com/enterprise/startups) and use
 
 ## Give your team access
 
-Choose administrators with [enterprise roles](https://docs.github.com/en/enterprise-cloud@latest/admin/managing-accounts-and-repositories/managing-roles-in-your-enterprise/abilities-of-roles), configure [membership and teams](https://docs.github.com/en/organizations), and review [account security](https://docs.github.com/en/authentication).
+- Choose administrators with [enterprise roles](https://docs.github.com/en/enterprise-cloud@latest/admin/managing-accounts-and-repositories/managing-roles-in-your-enterprise/abilities-of-roles).
+- Configure [membership and teams](https://docs.github.com/en/organizations).
+- Review [account security](https://docs.github.com/en/authentication).
 
 ## Put one workflow to work
 
 Choose one task your team needs now. Review setup, policy, and billing requirements before enabling products.
 
-| Goal | Start here |
-| --- | --- |
-| Configure AI-assisted development | [GitHub Copilot](https://docs.github.com/en/copilot) |
-| Automate builds, tests, and deployment | [GitHub Actions](https://docs.github.com/en/actions) |
-| Find and address security issues | [Code security](https://docs.github.com/en/code-security) |
-
-For practice in a sample repository, start with one of the [hands-on exercises](./Resources%20Page.md#learn-by-doing).
+Start with a [hands-on exercise and its product setup guide](./Resources%20Page.md#learn-by-doing): practice in a sample repository, then follow the maintained documentation for your team's setup.
 
 ## Need help?
 

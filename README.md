@@ -1,13 +1,6 @@
 # GitHub for Startups
 
-Understand the offer, apply through a participating partner, set up an approved account, and put GitHub to work.
-
-## Start here
-
-- **Applying?** Check [eligibility](#before-you-apply), then [find your referral route](#how-to-apply).
-- **Already approved?** Follow GitHub's email to the applicant's primary address and [set up your account](./Program%20Guide.md).
-- **Ready to build?** Complete one [hands-on exercise](./Resources%20Page.md#learn-by-doing).
-- **Supporting a portfolio?** Use the [partner guide and sharing copy](./Partner%20Assets.md).
+[Apply](./README.md#before-you-apply) · [Set up](./Program%20Guide.md) · [Build](./Resources%20Page.md#learn-by-doing) · [Share](./Partner%20Assets.md)
 
 ## The offer
 
@@ -15,9 +8,19 @@ Eligible startups can receive **$10,000 in flexible GitHub credits** across GitH
 
 GitHub reviews applications against the [current program terms and FAQ](https://github.com/enterprise/startups).
 
-**Plan ahead:** active products move to paid billing when credits run out or expire. Review the [account and billing requirements](./Program%20Guide.md) before applying.
+> [!IMPORTANT]
+> **Plan ahead:** active products move to paid billing when credits run out or expire. Review the [account and billing requirements](./Program%20Guide.md) before applying.
 
-### Before you apply
+## Start here
+
+| Your situation | Next step |
+| --- | --- |
+| Applying? | Check [eligibility](#before-you-apply), then [find your referral route](#how-to-apply). |
+| Already approved? | Follow GitHub's email to the applicant's primary address and [set up your account](./Program%20Guide.md). |
+| Ready to build? | Complete one [hands-on exercise](./Resources%20Page.md#learn-by-doing). |
+| Supporting a portfolio? | Use the [partner guide and sharing copy](./Partner%20Assets.md). |
+
+## Before you apply
 
 Apply only if all four published criteria are true:
 
@@ -26,9 +29,10 @@ Apply only if all four published criteria are true:
 - Not have been on a GitHub Enterprise plan within the past six months.
 - Not have previously received GitHub credits or GitHub Enterprise licenses.
 
-The FAQ also describes returning Enterprise customers. If you have used Enterprise before, [ask the startup team](#get-help) how the prior-license condition applies to you.
+> [!NOTE]
+> The FAQ also describes returning Enterprise customers. If you have used Enterprise before, [ask the startup team](#get-help) how the prior-license condition applies to you.
 
-### How to apply
+## How to apply
 
 1. Check the [partner directory](https://github.com/enterprise/startups/partners) for your investor, accelerator, or incubator.
 2. Ask your participating partner for a referral and use the exact application link they provide.

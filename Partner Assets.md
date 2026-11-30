@@ -1,30 +1,24 @@
 # Share GitHub for Startups with your portfolio
 
-[Back to GitHub for Startups](./README.md)
+[Apply](./README.md#before-you-apply) · [Set up](./Program%20Guide.md) · [Build](./Resources%20Page.md#learn-by-doing) · [Share](./Partner%20Assets.md)
 
-Use the exact referral route and keep changing program terms linked to their source.
+**Use the exact referral link GitHub supplied for your organization.** If the link is missing or uncertain, ask your GitHub for Startups contact or [program support](./README.md#get-help).
+
+## Copy for an approved partner
+
+Use in a marketplace profile, portfolio page, or newsletter after GitHub confirms your partnership:
+
+> Eligible startups affiliated with [Partner name] can apply for GitHub for Startups. GitHub reviews each application.
+>
+> Review the [current offer, eligibility, and billing guidance](https://github.com/enterprise/startups), then apply through our exact referral link. Active products transition to standard paid billing when credits run out or expire.
+
+Replace `[Partner name]`, then add your confirmed referral link separately. Never construct or reuse another partner's link.
 
 ## Referral steps
 
 1. Confirm the exact referral link supplied for your organization.
 2. Share the [current offer and eligibility](./README.md#the-offer) with that link.
 3. After approval, point founders to GitHub's email to the applicant and the [program guide](./Program%20Guide.md).
-
-If the link is missing or uncertain, ask your GitHub for Startups contact or [program support](./README.md#get-help). Never construct a link from your organization's name or use another partner's link. GitHub reviews every startup application.
-
-### Copy for an approved partner
-
-Use in a marketplace profile, portfolio page, or newsletter after GitHub confirms your partnership:
-
-> Eligible startups affiliated with [Partner name] can receive $10,000 in flexible GitHub credits across GitHub Enterprise, Copilot, Advanced Security, Actions, and other eligible offerings. Credits are valid for up to 12 months from approval, or until used up, whichever comes first.
->
-> GitHub reviews each application. Active products transition to standard paid billing when credits run out or expire.
->
-> Eligibility: outside funding (Series B or earlier; non-equity credits don't count); not on a GitHub Enterprise plan in the past six months; no previous GitHub credits or Enterprise licenses. A valid payment method is required.
->
-> Review the [current offer, eligibility, and billing guidance](https://github.com/enterprise/startups), then apply through our exact referral link.
-
-Replace `[Partner name]`, then add your confirmed referral link separately. Never construct or reuse another partner's link.
 
 ### Do not promise
 
