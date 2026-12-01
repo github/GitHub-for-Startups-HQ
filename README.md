@@ -1,60 +1,49 @@
 # GitHub for Startups
 
-**Build on GitHub's full agentic platform, with credits for your startup.**
-
-Copilot's coding agent and code review to ship faster, Actions to automate your pipeline, Advanced Security to protect your code. Apply through your investor, accelerator, or incubator.
-
-```mermaid
-flowchart LR
-    A[Find your partner] --> B[Apply with their link]
-    B --> C[GitHub reviews]
-    C --> D[Set up your account]
-    D --> E[Build and ship]
-```
-
 ## The offer
 
-Eligible startups can receive **$10,000 in flexible GitHub credits** across GitHub Enterprise, Copilot, Advanced Security, Actions, and other eligible offerings. Credits last **up to 12 months from approval**, or until used up, whichever comes first.
+**$10,000 in flexible GitHub credits for eligible startups.**
 
-GitHub reviews every application against the [current program terms and FAQ](https://github.com/enterprise/startups).
+Use them across GitHub Enterprise, Copilot, Advanced Security, Actions, and other eligible offerings. Credits last **up to 12 months from approval** or until you use them up, whichever comes first. [Read the program terms and FAQ](https://github.com/enterprise/startups).
 
 ## Start here
 
-| You are... | Do this |
+| Where you are | Next steps |
 | --- | --- |
-| Applying | Check [eligibility](#before-you-apply), then [get your partner's application link](#how-to-apply). |
-| Approved | Open GitHub's email to your primary address, then [set up your account](./Program%20Guide.md). |
-| Ready to build | Finish one [hands-on exercise](./Resources%20Page.md#learn-by-doing). |
-| Backing startups | Grab the [partner guide and sharing copy](./Partner%20Assets.md). |
+| Applying | [Check eligibility](#before-you-apply) → [Find your partner](https://github.com/enterprise/startups/partners) → [Apply](#how-to-apply) |
+| Approved | [Set up your account](./Program%20Guide.md) → [Invite your team](./Program%20Guide.md#add-your-team) → [Build](./Resources%20Page.md#learn-by-doing) |
+| Exploring | [Build a workflow](./Resources%20Page.md#learn-by-doing) |
+| Partner | [Share the program](./Partner%20Assets.md#send-this) |
+
+![GitHub logo on green and blue blocks](https://images.ctfassets.net/8aevphvgewt8/1LafOfw4ePsngKmQcUGbwF/71683e9a970b5618565519db6de24973/GitHub_Startups_Hero_Dark.webp?w=1600&h=320&fit=fill&f=bottom&fm=jpg&q=85)
 
 ## Before you apply
 
 You can apply if all four describe your startup:
 
-- You've raised outside funding at Series B or earlier. Non-equity credits don't count as outside funding.
-- You're affiliated with a GitHub for Startups partner.
-- You haven't been on a GitHub Enterprise plan in the past six months.
-- You haven't received GitHub credits or GitHub Enterprise licenses before.
+- **Funding:** You've raised outside funding at Series B or earlier (excluding non-equity credits).
+- **Partner:** You're affiliated with an approved GitHub for Startups partner.
+- **Plan history:** You haven't been on a GitHub Enterprise plan in the past six months.
+- **Prior credits or licenses:** You haven't previously received GitHub credits or GitHub Enterprise licenses.
 
-> [!NOTE]
-> Used GitHub Enterprise before? If you're unsure whether you can apply, [ask the startup team](#get-help).
-
-> [!IMPORTANT]
-> **Plan ahead:** active products move to paid billing when credits run out or expire. Read the [account and billing requirements](./Program%20Guide.md) before you apply.
+Used Enterprise before? If you're unsure how the prior-license rule applies, [contact program support](#get-help).
 
 ## How to apply
 
-1. Find your investor, accelerator, or incubator in the [partner directory](https://github.com/enterprise/startups/partners).
-2. Ask them for a referral and use the exact application link they give you.
-3. Submit your application. When GitHub emails the primary address on it, follow the [program guide](./Program%20Guide.md).
+> [!IMPORTANT]
+> **Before using your credits:** Active products automatically move to standard paid billing when credits run out or expire. [Set a budget first](./Program%20Guide.md#set-a-budget).
 
-Can't find your partner or unsure about a referral? [Contact the startup team](#get-help). Not eligible or no partner yet? [Start a free trial](https://github.com/get_started?with=enterprise) instead.
+1. **Get your partner link.** Find your investor, accelerator, or incubator in the [partner directory](https://github.com/enterprise/startups/partners). Ask them for their GitHub-issued application link.
+2. **Choose the right enterprise.** Credits are applied only to the enterprise account on your application and **can't be transferred later.** [Check your account type](https://docs.github.com/en/get-started/learning-about-github/types-of-github-accounts).
+3. **Apply.** Use the exact link your partner gave you. GitHub contacts the applicant at their primary email address.
+4. **Get set up.** If approved, [set up your account](./Program%20Guide.md) before turning on metered products.
+
+Can't find your partner? [Open a support ticket](https://help.github.com/support/contact). No partner, or not eligible? [Start a free trial](https://github.com/get_started?with=enterprise).
 
 ## Get help
 
-| Question | Where to go |
+| Question about | Go to |
 | --- | --- |
-| Application, referral, program benefits, or credit eligibility | [Open a GitHub Support ticket](https://help.github.com/support/contact) and choose **Credit Offers - GitHub for Startups**. |
-| Product setup, errors, access, or troubleshooting | [GitHub Support](https://help.github.com/) |
-
-See [how to open a support ticket](https://docs.github.com/en/support/contacting-github-support/creating-a-support-ticket) for plan-specific options. Keep account details in private support channels; never share passwords or tokens.
+| Program, application, or credits | [Open a support ticket](https://help.github.com/support/contact), category **Credit Offers - GitHub for Startups** |
+| Product or account | [GitHub Support](https://help.github.com/) · [Support options by plan](https://docs.github.com/en/support/contacting-github-support/creating-a-support-ticket) |
+| How a product works | [GitHub Docs](https://docs.github.com/en) |

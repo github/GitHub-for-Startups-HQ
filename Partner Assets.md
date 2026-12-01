@@ -1,52 +1,42 @@
-# Share GitHub for Startups with your portfolio
+# <a name="refer-a-startup"></a>Share GitHub for Startups
 
-[Apply](./README.md#before-you-apply) · [Set up](./Program%20Guide.md) · [Build](./Resources%20Page.md#learn-by-doing) · [Share](./Partner%20Assets.md)
+GitHub for Startups · [Start here](./README.md#start-here)
 
-Founders apply through you, so here's what you need to share it. **Always use the exact referral link GitHub gave your organization.** Missing or unsure? Ask your GitHub for Startups contact or [program support](./README.md#get-help).
+Send founders your GitHub-issued application link. We'll handle the program from there.
 
-## Copy for an approved partner
+## <a name="share-it-in-three-steps"></a>Get your link
 
-Use in a marketplace profile, portfolio page, or newsletter after GitHub confirms your partnership:
+Each approved partner has a GitHub-issued application link. **Use it exactly as provided.** Can't find it? Ask your GitHub for Startups contact or [contact program support](./README.md#get-help).
 
-> Eligible startups affiliated with [Partner name] can apply for GitHub for Startups: credits toward GitHub Enterprise, Copilot, Advanced Security, and Actions. GitHub reviews each application.
+Not a partner yet? [Apply to join](https://github.com/enterprise/startups/partner-application).
+
+## <a name="what-your-founders-get"></a><a name="copy-for-an-approved-partner"></a>Send this
+
+Replace `[YOUR GITHUB-ISSUED LINK]` with the exact link GitHub provided.
+
+> **Building on GitHub?**
 >
-> Review the [current offer, eligibility, and billing guidance](https://github.com/enterprise/startups), then apply through our exact referral link. Active products transition to standard paid billing when credits run out or expire.
+> We're a GitHub for Startups partner. Eligible startups can receive flexible GitHub credits across Enterprise, Copilot, Advanced Security, Actions, and other eligible offerings.
+>
+> **Apply:** [YOUR GITHUB-ISSUED LINK]
+>
+> GitHub reviews applications and handles onboarding and program support.
 
-Replace `[Partner name]`, then add your confirmed referral link separately. Never construct or reuse another partner's link.
+## Point founders here
 
-## Referral steps
-
-1. Confirm the exact referral link supplied for your organization.
-2. Share the [current offer and eligibility](./README.md#the-offer) with that link.
-3. After approval, point founders to GitHub's email to the applicant and the [program guide](./Program%20Guide.md).
-
-### Do not promise
-
-- Approval or timing. GitHub reviews every application.
-- Eligibility. Partner affiliation alone does not make a startup eligible.
-- That programs combine. Microsoft for Startups is a separate program with its own [GitHub Enterprise benefit](https://learn.microsoft.com/en-us/startups/investor-network-benefits/technical-benefits/github-enterprise). Previous GitHub Enterprise credits through Microsoft count toward the one redemption.
-- Credit uses beyond the [current terms](./README.md#the-offer).
-
-### When founders ask
-
-| Question | Send them to |
+| Founder is | Send them to |
 | --- | --- |
-| Also using Microsoft for Startups, or backed by more than one partner? | [One redemption per startup](./Program%20Guide.md#plan-for-billing) |
-| Not eligible or no partner yet? | [Free trial](https://github.com/get_started?with=enterprise) |
-| Credits run out or expire? | [Paid billing](./Program%20Guide.md#plan-for-billing) |
+| Checking eligibility | [Eligibility](./README.md#before-you-apply) |
+| Approved | [Account setup](./Program%20Guide.md) |
+| Ready to build | [Workflows](./Resources%20Page.md#learn-by-doing) |
+| Stuck | [Get help](./README.md#get-help) |
 
-## Help founders learn and connect
+## <a name="when-founders-ask"></a>Common questions
 
-Share one [hands-on exercise](./Resources%20Page.md#learn-by-doing), or use it to start a session you organize. For more options, point founders to [learning, community, events, and provider resources](./Resources%20Page.md).
+- **Can we use the program more than once?** Each startup can redeem the offer once. [Check the redemption rules](./Program%20Guide.md#plan-for-billing).
+- **What happens when credits end?** Active products automatically move to standard paid billing when credits run out or expire. [Check billing](./Program%20Guide.md#plan-for-billing).
+- **We're already using GitHub. Do we have to start over?** You may be able to [add an existing organization to your enterprise](https://docs.github.com/en/enterprise-cloud@latest/admin/managing-accounts-and-repositories/managing-organizations-in-your-enterprise/adding-organizations-to-your-enterprise). [Check eligibility](./README.md#before-you-apply) if you've used GitHub Enterprise before.
 
-Before announcing a GitHub-supported event or startup story, confirm it with your program contact. Speakers, venues, features, and tickets require separate approval.
+## <a name="build-together"></a>Build with us
 
-## Use current brand assets
-
-Follow [GitHub's logo and usage guidelines](https://brand.github.com/foundations/logo). Use only photos and other images you have permission to share.
-
-## Join the partner program
-
-Not yet a partner? Start with the [partner application](https://github.com/enterprise/startups/partner-application); submission does not establish a partnership.
-
-For founder application questions or product issues, use the [support directory](./README.md#get-help).
+Plan an event, article, or founder story with your GitHub for Startups contact. Follow the [GitHub logo guidelines](https://brand.github.com/foundations/logo).

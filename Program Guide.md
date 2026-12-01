@@ -1,43 +1,45 @@
-# Set up your approved account
+# <a name="set-up-your-approved-account"></a>Set up your account
 
-[Apply](./README.md#before-you-apply) · [Set up](./Program%20Guide.md) · [Build](./Resources%20Page.md#learn-by-doing) · [Share](./Partner%20Assets.md)
+GitHub for Startups · [Start here](./README.md#start-here)
 
-You're approved. **First, confirm the enterprise account named in GitHub's email to the applicant.** Credits belong to that account and can't be transferred.
+Approved? Do these five things.
 
-Still applying? Start with [GitHub for Startups](./README.md#the-offer).
+## <a name="confirm-your-account"></a>Confirm your enterprise
 
-## Confirm your account
+Confirm the enterprise account on your application before changing plans or moving repositories. **Credits can't be transferred.** Wrong account? Stop and [contact program support](./README.md#get-help).
 
-The program supports Enterprise Cloud accounts on GitHub.com only, not GitHub Enterprise Server instances or enterprises with data residency.
+The program supports Enterprise Cloud on GitHub.com only, not Enterprise Server or enterprises with data residency. [Check your account type](https://docs.github.com/en/get-started/learning-about-github/types-of-github-accounts) or [add an existing organization to your enterprise](https://docs.github.com/en/enterprise-cloud@latest/admin/managing-accounts-and-repositories/managing-organizations-in-your-enterprise/adding-organizations-to-your-enterprise).
 
-- New to personal, organization, and enterprise accounts? Start with [types of GitHub accounts](https://docs.github.com/en/get-started/learning-about-github/types-of-github-accounts).
-- Match the enterprise account to GitHub's email to the applicant before changing plans or moving repositories.
-- Before a transfer, read [adding organizations to your enterprise](https://docs.github.com/en/enterprise-cloud@latest/admin/managing-accounts-and-repositories/managing-organizations-in-your-enterprise/adding-organizations-to-your-enterprise).
-- For administration, use the [Enterprise Cloud documentation](https://docs.github.com/en/enterprise-cloud@latest). For an account mismatch, ask [program support](./README.md#get-help).
+## <a name="protect-your-credits-in-week-one"></a>Set a budget
+
+Before turning on metered products, [set budgets and alerts](https://docs.github.com/en/billing/how-tos/set-up-budgets). **Alerts alone don't stop usage.** Check the stop setting when you configure a budget.
 
 ## Plan for billing
 
-- **One redemption:** previous GitHub Enterprise credits through Microsoft or GitHub for Startups count.
-- **Payment method required:** expect an authorization charge. A missing payment method or failed authorization will lock the account.
-- **Watch the primary email:** program and billing communications go to the enterprise owner.
-- **Paid transition:** active products move to paid billing when credits run out or expire. Review usage and decide what to keep before then.
-- **Azure billing:** if a subscription is attached, GitHub for Startups credits apply first. After they are exhausted, all usage is charged to that Azure subscription.
-- **Early downgrade:** you forfeit remaining credits and eligibility to reapply.
+**Active products automatically switch to standard paid billing when credits run out or expire.**
 
-Read the [current program terms](https://github.com/enterprise/startups) and use [GitHub billing documentation](https://docs.github.com/en/billing) to track usage, budgets, and charges. Do not treat a plan change as a program application.
+- **Payment method:** Keep a valid payment method on file. Expect an authorization charge; an invalid or missing payment method, or a failed authorization, will lock your account.
+- **Enterprise owner's inbox:** Monitor the primary email address of the enterprise account owner or owners for program and billing messages.
+- **Azure subscription:** If you've added an Azure subscription, credits apply first. Once they're used up, all usage is charged to that subscription.
+- **Early downgrade:** If you downgrade before your credits are fully used or the program period ends, you forfeit any remaining credits and can't reapply.
+- **One redemption:** Each startup can redeem the offer once. Previous GitHub Enterprise credits through Microsoft or GitHub for Startups make it ineligible for additional credits.
 
-## Give your team access
+[Read the official billing terms](https://github.com/enterprise/startups).
 
-- Choose administrators with [enterprise roles](https://docs.github.com/en/enterprise-cloud@latest/admin/managing-accounts-and-repositories/managing-roles-in-your-enterprise/abilities-of-roles).
-- Configure [membership and teams](https://docs.github.com/en/organizations).
-- Review [account security](https://docs.github.com/en/authentication).
+## <a name="give-your-team-access"></a>Add your team
 
-## Put one workflow to work
+- [Choose enterprise administrator roles](https://docs.github.com/en/enterprise-cloud@latest/admin/managing-accounts-and-repositories/managing-roles-in-your-enterprise/abilities-of-roles)
+- [Manage membership and teams](https://docs.github.com/en/organizations)
+- [Review authentication and account security](https://docs.github.com/en/authentication)
 
-Pick one thing your team needs this week and get it working. Check setup, policy, and billing requirements before you turn products on.
+## Set your defaults
 
-Start with a [hands-on exercise and its setup guide](./Resources%20Page.md#learn-by-doing): practice in a sample repository, then roll it out to your team.
+| Area | Action |
+| --- | --- |
+| AI | [Set Copilot policies](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-enterprise-policies) |
+| Secrets | [Enable push protection](https://docs.github.com/en/code-security/how-tos/secure-your-secrets/prevent-future-leaks/enable-push-protection) |
+| Dependencies | [Enable Dependabot alerts](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/configure-dependabot-alerts) |
 
-## Need help?
+Need setup or billing help? [Get support](./README.md#get-help).
 
-Use the [support directory](./README.md#get-help) for program questions or product troubleshooting.
+**Done.** [Build something →](./Resources%20Page.md#learn-by-doing)
